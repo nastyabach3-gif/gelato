@@ -31,7 +31,7 @@ async function funkzia(sortType = 'default', searchTerm = '') {
             <h5 class="card-subtitle m-2" style="text-align: center" >${content[key].title}</h5>
             <p class="card-text" style="text-align: center">${content[key].descr} </br></br> Цена ${content[key].price} р.</p>
             <input type="hidden" name="code" value="${content[key].code}">
-            <p class="card-text" style="text-align: center">Заказать <input class="w-25" type="number" name="amount" value="10" ></p>
+            <p class="card-text" style="text-align: center">Заказать <input class="w-25" type="number" name="amount" value="0" ></p>
         </li>
         `;
     }
@@ -52,6 +52,7 @@ function resetSearch() {
     document.getElementById('poisk').value = ''; // сброс поисковика
  funkzia('default', '');
 }
+
 
 
 
